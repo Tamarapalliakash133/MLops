@@ -1,0 +1,15 @@
+2026-04-03 16:36:34,606 - INFO - Starting tracking script
+2026-04-03 16:36:34,670 - INFO - MLflow initialized
+2026-04-03 16:36:34,874 - INFO - Model loaded
+2026-04-03 16:36:34,902 - INFO - Test data loaded
+2026-04-03 16:36:37,866 - INFO - Accuracy: 0.65
+2026-04-03 16:37:49,881 - INFO - Starting tracking script
+2026-04-03 16:37:49,908 - INFO - MLflow initialized
+2026-04-03 16:37:49,999 - INFO - Model loaded
+2026-04-03 16:37:50,010 - INFO - Test data loaded
+2026-04-03 16:37:52,079 - INFO - Accuracy: 0.65
+2026-04-03 18:36:02,507 - INFO - Starting tracking script
+2026-04-03 18:36:02,528 - INFO - MLflow initialized
+2026-04-03 18:36:02,585 - INFO - Model loaded
+2026-04-03 18:36:02,593 - INFO - Test data loaded
+2026-04-03 18:36:03,629 - INFO - Accuracy: 0.65
